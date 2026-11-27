@@ -19,13 +19,13 @@ concluding anything from a search that returns nothing:
 
 - **Provisional applications are never published by the USPTO.** They confer a priority date and
   are not searchable. A provisional will not appear in Google Patents, ever.
-- **Non-provisional applications publish at eighteen months from the earliest priority date.** The
-  five utility applications below were filed 17 September 2025 and claim priority to provisionals
-  filed from 23 May 2025, so they are scheduled to publish around **23 November 2026**.
+- **Non-provisional applications publish at eighteen months from the earliest priority date.**
+  **19/332,028** was published by the USPTO on **26 November 2026** as
+  **[US 2026/0377864 A1](https://ppubs.uspto.gov/pubwebapp/external.html?q=20260377864.pn.)**,
+  *Surplus Flow Redistribution and Civic Economic Coordination in Decentralized Systems*.
 
-Until then, absence from public patent search is the expected condition and is not evidence in
-either direction. Application numbers can be verified by the applicant or an authorized party
-through [USPTO Patent Center](https://patentcenter.uspto.gov/); the filings themselves are here.
+Application numbers can be verified by the applicant or an authorized party through
+[USPTO Patent Center](https://patentcenter.uspto.gov/); the filings themselves are here.
 
 ---
 
@@ -40,7 +40,7 @@ provisional applications listed further below.
 | **19/331,981** | [BlockMesh Memory-Mesh Architecture, Stateless Protocol, Epoch Coordination, and Deterministic On-Chain Virtual Machine Execution](<Utility Applications/BlockMesh_Memory/BLOCKMESH_MEM.md>) |
 | **19/332,006** | [Identity, Privacy, and Selective Disclosure in Decentralized Memory Mesh Systems](<Utility Applications/Identity_Privacy/IDENTITY_PRIVACY.md>) |
 | **19/332,021** | [Memory-Flow, Field Pressure, and Reflex Event Orchestration in Distributed Ledgers](<Utility Applications/Memory_Flow/MEM_FLOW.md>) |
-| **19/332,028** | [Surplus Flow Redistribution and Civic Economic Coordination in Decentralized Systems](<Utility Applications/Surplus_Flow/SURPLUS_FLOW.md>) |
+| **19/332,028** | [Surplus Flow Redistribution and Civic Economic Coordination in Decentralized Systems](<Utility Applications/Surplus_Flow/SURPLUS_FLOW.md>) — **published 26 Nov 2026, [US 2026/0377864 A1](https://ppubs.uspto.gov/pubwebapp/external.html?q=20260377864.pn.)**; as published, claims 2, 8–12 and 21–34 stand and claims 1, 3–7 and 13–20 are canceled |
 
 ---
 
