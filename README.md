@@ -7,7 +7,7 @@ Inventor of record: **Kimzey, Samuel C.**
 Owner: **ZEAM Foundation LLC** (Delaware, file no. 10206388).  
 Exclusive licensee for development and commercialization: **ZEAM Labs LLC** (Delaware, file no. 10206382).
 
-**26 applications: 21 provisional, 5 non-provisional utility.** Each entry links to the filing as
+**The non-provisional utility applications and the provisional applications behind them.** Each entry links to the filing as
 Markdown; the same directory holds the PDF.
 
 ---
