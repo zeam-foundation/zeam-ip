@@ -4,7 +4,7 @@ The intellectual property record of **ZEAM Foundation LLC** — every U.S. paten
 filed on the ZEAM system, with its application number, filing date, and full text.
 
 Inventor of record: **Kimzey, Samuel C.**  
-Owner: **ZEAM Foundation LLC** (Delaware, file no. 10206388).  
+Assigned on grant to: **ZEAM Foundation LLC** (Delaware, file no. 10206388); until then the inventor files and prosecutes them.  
 Exclusive licensee for development and commercialization: **ZEAM Labs LLC** (Delaware, file no. 10206382).
 
 **The non-provisional utility applications and the provisional applications behind them.** Each entry links to the filing as
